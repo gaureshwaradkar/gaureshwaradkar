@@ -3,14 +3,20 @@
 <!--
 **gaureshwaradkar/gaureshwaradkar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+- 🔭 I’m currently working on : Creating my first few simple but websites and games too....
+
+- 🌱 I’m currently learning : AI , ML , SQL , PYTHON
+
+- 👯 I’m looking to collaborate on :Beginner level hackathons, Any new tech skills to learnt
+
+- ☕ Fueled by: Curiosity, late-night debugging, and good chai
+
+
+
+- 📫 How to reach me:
+• 💼 LinkedIn:www.linkedin.com/in/
+gauresh-waradkar-5899b8428
+
+• 📧 Email:gauresh815@gmail.com,waradkar.gauresh@gmail.com
